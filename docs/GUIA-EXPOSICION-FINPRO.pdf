@@ -1,0 +1,2083 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 6909
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F2 22 Tf
+25.2999999999999972 TL
+0.067 0.275 0.459 rg
+45.354330708661422 785.1970866141732586 Td
+(Guía de sustentación: FINPRO Store) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.275 0.459 rg
+45.354330708661422 737.0081102362204319 Td
+(Cómo usar esta guía) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 702.9923622047243725 Td
+(Esta guía sirve para preparar una exposición fluida. No memorices cada frase: comprende el flujo del sistema y) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 688.819133858267719 Td
+(explica con tus propias palabras. Practica primero el resumen de 60 segundos, luego la demostración de 8 a 10) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 674.6459055118109518 Td
+(minutos y finalmente las preguntas.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.275 0.459 rg
+45.354330708661422 643.4648031496062686 Td
+(1. Resumen de 60 segundos) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 609.4490551181102092 Td
+(FINPRO Store es un sistema web para administrar una tienda de laptops. Centraliza el inventario, las ventas, los) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 595.2758267716535556 Td
+(despachos, los usuarios y los informes. Cada equipo se registra con sus características y número de serie; luego) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 581.1025984251967884 Td
+(puede pasar por stock, venta y despacho. El sistema usa React para la interfaz, Firebase Firestore para los datos) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 566.9293700787401349 Td
+(y Firebase Functions para procesos automáticos, como informes por correo. También incluye control de roles,) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 552.7561417322833677 Td
+(validación de seriales únicos, exportación de reportes y auditoría de inventario con Excel.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 530.0789763779526993 Td
+(Para la tesis existe una maqueta local aislada. La empresa conserva una versión activa en producción. La) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 515.9057480314959321 Td
+(maqueta usa Firebase Emulator Suite para que las pruebas no modifiquen la información real.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.275 0.459 rg
+45.354330708661422 484.7246456692913057 Td
+(2. Problema y solución) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 445.0396062992125508 Td
+(Problema atendido) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 422.3624409448818255 Td
+(• El control de laptops, seriales, stock, ventas y despachos puede dispersarse entre registros manuales o) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 408.1892125984251152 Td
+(archivos Excel.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 394.0159842519684616 Td
+(• Un serial duplicado afecta la trazabilidad de un equipo.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 379.8427559055117513 Td
+(• Es difícil conocer rápidamente el stock, los movimientos y los responsables de una operación.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 365.6695275590550409 Td
+(• Los reportes manuales consumen tiempo y pueden contener errores.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 337.323070866141677 Td
+(Solución propuesta) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 314.6459055118109518 Td
+(FINPRO Store reúne la información en una sola aplicación. El personal registra equipos, consulta el inventario,) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 300.4726771653542983 Td
+(procesa ventas y despachos, controla accesos por rol y genera informes. La información se actualiza en tiempo) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 286.2994488188975311 Td
+(real cuando se usa Firebase.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.275 0.459 rg
+45.354330708661422 255.1183464566928478 Td
+(3. Arquitectura explicada de forma simple) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 225.3545669291337674 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 215.4333070866141497 Td
+(PERSONAL DE LA TIENDA) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 212.5986614173227451 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 202.6774015748030706 Td
+(        |) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 199.8427559055117229 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 189.9214960629919915 Td
+(        v) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 187.0868503937007006 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 177.1655905511810261 Td
+(FRONTEND: src/ \(React + Vite\)) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 174.3309448818896783 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 164.4096850393699469 Td
+(Pantallas, formularios, tablas y botones) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 161.575039370078656 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 151.6537795275589815 Td
+(        |) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 148.8191338582676053 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 138.8978740157479024 Td
+(        v) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 136.063228346456583 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 126.1419685039369369 Td
+(FIREBASE) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 123.307322834645575 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 113.3860629921258578 Td
+(Firestore: datos | Auth: autenticación | Emulator: pruebas locales) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 110.5514173228345385 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 100.6301574803148924 Td
+(        |) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 97.7955118110235162 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 87.8742519685038133 Td
+(        v) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 85.0396062992124939 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 75.1183464566928478 Td
+(BACKEND: functions/ \(Firebase Functions\)) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 72.2837007874014716 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 62.3624409448817687 Td
+(Procesos automáticos e informes programados) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 g
+211.9977952755905619 25.5120472440943331 Td
+(FINPRO Store · Guía de sustentación · Página 1) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 6079
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+45.354330708661422 785.1970866141732586 Td
+(Las dos versiones) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 762.5199212598424765 Td
+(Versión  |  Uso) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 748.346692913385823 Td
+(Producción  |  Está activa y la usa la empresa. No se modifica durante la tesis.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 734.1734645669291695 Td
+(Maqueta local  |  Esta copia se usa para desarrollo, demostración y pruebas aisladas.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 705.8270078740157487 Td
+(Qué significa frontend y backend) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 683.1498425196850803 Td
+(• `src/` es el frontend. Es lo que el usuario ve y utiliza en el navegador: login, tablas, formularios, botones e) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 668.9766141732283131 Td
+(informes.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 654.8033858267716596 Td
+(• `functions/` es el backend serverless. Es código que se ejecuta fuera del navegador para tareas automáticas o) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 640.6301574803148924 Td
+(sensibles.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 626.4569291338582389 Td
+(• Firebase es el servicio que almacena datos y conecta ambas capas.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.275 0.459 rg
+45.354330708661422 595.2758267716535556 Td
+(4. Mapa de archivos principales) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 561.2600787401574962 Td
+(Archivo o carpeta  |  Explicación para el jurado) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 547.086850393700729 Td
+(`src/main.jsx`  |  Punto de entrada: inicia React y muestra la aplicación.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 532.9136220472440755 Td
+(`src/App.jsx`  |  Núcleo del frontend: controla sesión, navegación, inventario, permisos y formularios.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 518.7403937007873083 Td
+(`src/firebase.js`  |  Configura Firestore y Authentication. En localhost conecta con emuladores.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 504.5671653543306547 Td
+(`src/services/api.js`  |  API interna actual para inventario: guardar, editar, eliminar, suscribirse y validar seriales.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 490.3939370078739444 Td
+(`src/permissions.js`  |  Define permisos y roles base del sistema.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 476.2207086614172908 Td
+(`src/components/RegistroVentasView.jsx`  |  Formulario de registro de equipos y validación visual de seriales.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 462.0474803149605805 Td
+(`src/components/AlmacenTabla.jsx`  |  Consulta del stock y datos operativos.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 447.8742519685038701 Td
+(`src/components/VentasView.jsx`  |  Consulta y gestión de ventas.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 433.7010236220471597 Td
+(`src/components/DespachosView.jsx`  |  Salidas, lotes, comprobantes y reversión a stock.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 419.5277952755905062 Td
+(`src/components/PanelInformes.jsx`  |  Panel de reportes y exportaciones.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 405.3545669291337958 Td
+(`src/components/HojaReportes.jsx`  |  Auditoría de Excel frente al inventario digital.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 391.1813385826770855 Td
+(`src/components/PanelGestionUsuarios.jsx`  |  Usuarios, roles y permisos.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 377.0081102362204319 Td
+(`src/serviciosReportes.js`  |  Generación de PDF y envío de informes desde el frontend.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 362.8348818897637216 Td
+(`functions/index.js`  |  Informes automáticos programados en Firebase Functions.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.275 0.459 rg
+45.354330708661422 331.6537795275589815 Td
+(5. Conceptos de código que debes saber explicar) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 291.9687401574802834 Td
+(import) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 269.2915748031495013 Td
+(import trae código de otro archivo o librería para reutilizarlo. Ejemplo: importar useState permite guardar) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 255.1183464566928478 Td
+(información que cambia en una pantalla; importar un componente permite mostrar una vista creada en otro) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 240.9451181102361943 Td
+(archivo.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 212.5986614173227736 Td
+(const) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 189.9214960629919915 Td
+(const declara una variable cuyo nombre no se reasigna. Se usa para funciones, configuraciones y referencias.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 175.748267716535338 Td
+(Ejemplo: const db representa la conexión de Firestore que utilizará la aplicación.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 147.4018110236219172 Td
+(function y return) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 124.7246456692912489 Td
+(Una function agrupa instrucciones para realizar una tarea. return devuelve el resultado. En React, una función de) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 110.5514173228345953 Td
+(componente devuelve la interfaz que se mostrará en el navegador.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 82.2049606299211746 Td
+(if) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 g
+211.9977952755905619 25.5120472440943331 Td
+(FINPRO Store · Guía de sustentación · Página 2) Tj
+ET
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 5319
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+45.354330708661422 785.1970866141732586 Td
+(if permite tomar decisiones. En FINPRO Store se usa, por ejemplo, para comprobar si una persona tiene permiso) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+45.354330708661422 771.0238582677164914 Td
+(antes de mostrar una opción o realizar una acción.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 742.6774015748030706 Td
+(div) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 720.0002362204724022 Td
+(div es un contenedor visual de HTML. Sirve para agrupar elementos, aplicar estilos y organizar una pantalla.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 691.6537795275589815 Td
+(props) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 668.9766141732283131 Td
+(Las props son datos o funciones que un componente padre entrega a un componente hijo. Ejemplo: App.jsx) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 654.8033858267716596 Td
+(entrega la lista de laptops a una tabla para que la muestre.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 626.4569291338582389 Td
+(useState) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 603.7797637795274568 Td
+(useState guarda datos que pueden cambiar y actualiza la pantalla cuando cambian. Ejemplos reales: laptops,) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 589.6065354330708033 Td
+(usuarioLogueado, pestanaActual, form y cargando.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 561.2600787401574962 Td
+(useEffect) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 538.5829133858267141 Td
+(useEffect ejecuta una tarea cuando se carga una pantalla o cuando cambia un dato. En FINPRO Store se usa) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 524.4096850393700606 Td
+(para suscribirse a Firestore, cargar usuarios y limpiar suscripciones al salir.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 496.0632283464566399 Td
+(map) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 473.3860629921259147 Td
+(map recorre una lista y crea un resultado por cada elemento. En React se usa para generar filas de una tabla a) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 459.2128346456692611 Td
+(partir de la lista de laptops.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 430.8663779527558404 Td
+(async y await) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 408.1892125984251152 Td
+(async define una función que realiza una tarea que demora, como guardar en Firestore. await espera el resultado) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 394.0159842519684616 Td
+(antes de continuar. Esto evita intentar mostrar éxito antes de que la base de datos termine la operación.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 365.6695275590550409 Td
+(onSnapshot) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 342.9923622047243725 Td
+(onSnapshot escucha cambios en Firestore en tiempo real. Si se registra o actualiza una laptop, la lista puede) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 328.8191338582676053 Td
+(refrescarse sin recargar toda la página.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.275 0.459 rg
+45.354330708661422 297.6380314960629221 Td
+(6. Módulos y cómo explicarlos) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 257.952992125984224 Td
+(Inicio de sesión y permisos) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 235.2758267716534419 Td
+(El sistema identifica al usuario y su rol. Los permisos determinan qué módulos puede ver y qué acciones puede) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 221.1025984251967884 Td
+(ejecutar. Por ejemplo, no todos los usuarios pueden eliminar equipos, ver finanzas o administrar roles.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 198.4254330708660063 Td
+(Frase sugerida: “El control de acceso se implementa por permisos. La interfaz adapta las opciones visibles según) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 184.2522047244093528 Td
+(el rol del usuario; como mejora de seguridad, estas restricciones también deben estar respaldadas por reglas de) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 170.0789763779526993 Td
+(Firestore.”) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 141.7325196850392786 Td
+(Registro e inventario) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 119.0553543307086102 Td
+(Se registra una laptop con marca, modelo, procesador, RAM, almacenamiento, GPU, precios, serial, lote,) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 104.882125984251843 Td
+(imágenes y estado. El sistema puede registrar varios equipos de un mismo lote.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 82.2049606299211746 Td
+(Frase sugerida: “Cada equipo tiene una ficha digital. Esto facilita saber qué equipo ingresó, cuál es su costo, cuál) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 68.0317322834645211 Td
+(es su precio y en qué estado se encuentra.”) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 g
+211.9977952755905619 25.5120472440943331 Td
+(FINPRO Store · Guía de sustentación · Página 3) Tj
+ET
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 6227
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+45.354330708661422 785.1970866141732586 Td
+(Serial único) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 762.5199212598424765 Td
+(El serial se normaliza quitando espacios y usando mayúsculas. Se valida antes de guardar y también mientras el) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 748.346692913385823 Td
+(usuario escribe. Si el serial ya existe, se informa el error y se bloquea el guardado.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 725.6695275590550409 Td
+(Frase sugerida: “La validación de seriales protege la trazabilidad. El sistema evita que dos registros representen) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 711.4962992125983874 Td
+(accidentalmente al mismo equipo.”) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 683.1498425196850803 Td
+(Ventas y almacén) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 660.4726771653542983 Td
+(Almacén permite consultar equipos disponibles. Ventas guarda datos comerciales como cliente, destino, pago,) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 646.2994488188976447 Td
+(precio, costo y utilidad, de acuerdo con los permisos asignados.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 617.952992125984224 Td
+(Despachos) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 595.2758267716535556 Td
+(Un despacho registra la salida de uno o varios equipos. Puede asignarse un precio total por lote o precios) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 581.1025984251967884 Td
+(individuales. Se almacenan cliente, destino, responsables, fecha y comprobante. Si hubo un error, la salida puede) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 566.9293700787401349 Td
+(revertirse y el equipo vuelve a stock.) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 538.5829133858267141 Td
+(Informes y auditoría) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 515.9057480314959321 Td
+(Los informes resumen ingresos, ventas, stock y utilidad. Se exportan datos a PDF o Excel. La auditoría compara) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 501.7325196850393354 Td
+(seriales de un Excel con Firestore e identifica coincidencias, faltantes y posibles errores de digitación.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.275 0.459 rg
+45.354330708661422 470.5514173228345953 Td
+(7. Flujo operativo que debes demostrar) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 440.7876377952755433 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 430.8663779527558404 Td
+(1. Iniciar sesión) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 428.0317322834645211 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 418.1104724409448181 Td
+(2. El sistema identifica rol y permisos) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 415.2758267716534988 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 405.3545669291337958 Td
+(3. Registrar una laptop con serial y especificaciones) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 402.5199212598424765 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 392.5986614173227736 Td
+(4. Validar que el serial no esté duplicado) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 389.7640157480313974 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 379.8427559055117513 Td
+(5. Consultar el equipo en almacén o tabla general) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 377.0081102362203751 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 367.086850393700729 Td
+(6. Registrar venta o salida por despacho) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 364.2522047244093528 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 354.3309448818897067 Td
+(7. Generar comprobante o revisar el historial) Tj
+ET
+0.96 0.97 0.98 rg
+45.354330708661422 351.4962992125983305 504.5669291338583093 -14.1732283464566944 re
+f
+BT
+/F5 8.5 Tf
+9.7749999999999986 TL
+0. g
+56.6929133858267775 341.5750393700786844 Td
+(8. Consultar informe o exportar Excel/PDF) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 308.9766141732283131 Td
+(Estados principales) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 286.2994488188975311 Td
+(• `STOCK`: equipo disponible.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 272.1262204724408775 Td
+(• `VENDIDO`: equipo asociado a una venta.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 257.952992125984224 Td
+(• `SEGUNDA`: equipo clasificado como segunda mano.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 243.7797637795274568 Td
+(• `DESPACHADO`: estado complementario de salida usado en el módulo de despachos.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 221.1025984251967884 Td
+(Nota técnica: existe uso histórico de ALMACEN en algunos fragmentos. Para una mejora futura se debe unificar el) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 206.9293700787401349 Td
+(catálogo definitivo de estados.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.275 0.459 rg
+45.354330708661422 175.748267716535338 Td
+(8. Guion de demostración: 8 a 10 minutos) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 136.0632283464566399 Td
+(Minuto 0 a 1: presentación) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 113.3860629921258578 Td
+(“Buenos días. Mi proyecto se denomina FINPRO Store. Es un sistema web para gestionar inventario, ventas,) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 99.2128346456692043 Td
+(despachos, usuarios e informes de una tienda de laptops. El objetivo es centralizar la trazabilidad de cada equipo) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 85.0396062992125508 Td
+(desde su ingreso hasta su salida.”) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 g
+211.9977952755905619 25.5120472440943331 Td
+(FINPRO Store · Guía de sustentación · Página 4) Tj
+ET
+endstream
+endobj
+11 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 12 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 5780
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+45.354330708661422 785.1970866141732586 Td
+(Minuto 1 a 2: problema y usuarios) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 762.5199212598424765 Td
+(“El sistema responde a la necesidad de controlar seriales, stock, ventas y despachos en una sola plataforma. Los) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 748.346692913385823 Td
+(usuarios tienen roles diferentes, por lo que cada uno accede solo a las funciones necesarias para su trabajo.”) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 720.0002362204724022 Td
+(Minuto 2 a 3: arquitectura) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 697.3230708661417339 Td
+(“La interfaz está desarrollada con React y Vite. Los datos se gestionan con Firebase Firestore. Las funciones) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 683.1498425196850803 Td
+(automáticas se ejecutan en Firebase Functions. Para esta sustentación uso una maqueta local conectada a) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 668.9766141732283131 Td
+(Firebase Emulator Suite, por lo que no se alteran los datos de la empresa.”) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 640.6301574803148924 Td
+(Minuto 3 a 5: registro e inventario) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 617.952992125984224 Td
+(“Ahora registraré un equipo. Ingreso sus especificaciones, costo, precio, lote y número de serie. El serial se valida) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 603.7797637795274568 Td
+(en tiempo real. Si existe otro equipo con el mismo serial, el sistema no permite guardar. Luego el equipo aparece) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 589.6065354330708033 Td
+(en el inventario y puede consultarse mediante filtros.”) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 561.2600787401574962 Td
+(Minuto 5 a 6: ventas y despacho) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 538.5829133858267141 Td
+(“Cuando se realiza una venta, se registra la información comercial. Desde despachos se puede seleccionar uno o) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 524.4096850393700606 Td
+(varios equipos, registrar el cliente, destino y responsables, y generar un comprobante. La salida puede revertirse) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 510.2364566929133503 Td
+(si se cometió un error, devolviendo el equipo a stock.”) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 481.8899999999999295 Td
+(Minuto 6 a 7: informes y auditoría) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 459.2128346456692611 Td
+(“El módulo de informes permite analizar ingresos, ventas y stock. También exporta información a Excel o PDF. La) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 445.0396062992125508 Td
+(auditoría compara el inventario digital con un archivo Excel y detecta coincidencias, faltantes o seriales similares.”) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 416.69314960629913 Td
+(Minuto 7 a 8: cierre) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 394.0159842519684616 Td
+(“Como resultado, el sistema ofrece centralización, trazabilidad por serial, control por roles y acceso a reportes.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 379.8427559055117513 Td
+(Como mejoras futuras se propone fortalecer reglas de seguridad, mover secretos a variables de entorno y) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 365.6695275590550409 Td
+(completar la separación de capas del código.”) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.275 0.459 rg
+45.354330708661422 334.4884251968503008 Td
+(9. Preguntas probables del jurado) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 294.8033858267715459 Td
+(¿Por qué usaste React?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 272.1262204724408775 Td
+(“Porque permite construir una interfaz por componentes reutilizables. Esto facilita separar pantallas como) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 257.952992125984224 Td
+(inventario, ventas, despachos e informes, y actualizar la interfaz cuando cambian los datos.”) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 229.6065354330708033 Td
+(¿Por qué usaste Firebase?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 206.9293700787401349 Td
+(“Firestore permite almacenar datos en la nube y sincronizarlos en tiempo real. Firebase Functions permite) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 192.7561417322833677 Td
+(ejecutar procesos automáticos sin administrar un servidor propio. Esto reduce la infraestructura necesaria para un) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 178.5829133858267141 Td
+(sistema de este alcance.”) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 150.2364566929132934 Td
+(¿Cómo evitas seriales duplicados?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 127.559291338582625 Td
+(“Normalizo el serial, valido en el formulario, valido antes de guardar y cuento con una auditoría para detectar) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 113.3860629921258578 Td
+(duplicados históricos. Como evolución de producción, recomiendo trasladar la validación definitiva a una Cloud) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 99.2128346456692043 Td
+(Function o transacción protegida.”) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 70.8663779527557836 Td
+(¿Cómo proteges la información?) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 g
+211.9977952755905619 25.5120472440943331 Td
+(FINPRO Store · Guía de sustentación · Página 5) Tj
+ET
+endstream
+endobj
+13 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 14 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 6010
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+45.354330708661422 785.1970866141732586 Td
+(“El sistema maneja roles y permisos para limitar las acciones en la interfaz. Para una protección completa, las) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+45.354330708661422 771.0238582677164914 Td
+(reglas de Firestore deben aplicar las mismas restricciones en la base de datos. Además, las claves deben) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+45.354330708661422 756.8506299212598378 Td
+(mantenerse fuera del código mediante variables de entorno y secretos.”) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 728.5041732283464171 Td
+(¿Cómo trabajas sin afectar a la empresa?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 705.8270078740157487 Td
+(“La empresa conserva su versión activa. Para la tesis trabajo con una copia local y Firebase Emulator Suite, que) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 691.6537795275589815 Td
+(simula Firestore y Authentication en mi computadora. Por eso las pruebas no escriben en la base de datos) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 677.480551181102328 Td
+(productiva.”) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 649.1340944881889072 Td
+(¿Qué ocurre si una salida se registró por error?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 626.4569291338582389 Td
+(“El módulo de despachos incluye reversión. Al revertir, se elimina la información operativa de la salida y el equipo) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 612.2837007874015853 Td
+(retorna a estado STOCK.”) Tj
+ET
+BT
+/F2 11 Tf
+12.6499999999999986 TL
+0.165 0.361 0.557 rg
+45.354330708661422 583.9372440944881646 Td
+(¿Cuál es la diferencia entre frontend y backend?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 561.2600787401574962 Td
+(“El frontend es la interfaz que usa el personal, ubicada principalmente en src. El backend ejecuta procesos fuera) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 547.086850393700729 Td
+(del navegador; en este proyecto está representado por Firebase y la carpeta functions.”) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.275 0.459 rg
+45.354330708661422 515.9057480314959321 Td
+(10. Traducción de código a lenguaje simple) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 481.8899999999999295 Td
+(Código o concepto  |  Traducción para explicar) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 467.716771653543276 Td
+(`import`  |  Traigo una herramienta o componente ya creado para reutilizarlo.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 453.5435433070865656 Td
+(`const`  |  Guardo una referencia o valor con un nombre.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 439.3703149606298552 Td
+(`useState`  |  Guardo información que puede cambiar en pantalla.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 425.1970866141731449 Td
+(`useEffect`  |  Ejecuto una tarea al cargar o al cambiar información.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 411.0238582677164914 Td
+(`props`  |  Envío datos o funciones de un componente a otro.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 396.850629921259781 Td
+(`async/await`  |  Espero una tarea que tarda, por ejemplo guardar en la base de datos.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 382.6774015748030706 Td
+(`onSnapshot`  |  Escucho cambios de Firestore en tiempo real.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 368.5041732283464171 Td
+(`addDoc`  |  Creo un nuevo documento en Firestore.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 354.3309448818897067 Td
+(`updateDoc`  |  Actualizo un documento existente.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 340.1577165354329964 Td
+(`deleteDoc`  |  Elimino un documento autorizado.) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0. g
+45.354330708661422 325.9844881889763428 Td
+(`div`  |  Agrupo elementos visuales de una pantalla.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.275 0.459 rg
+45.354330708661422 294.8033858267715459 Td
+(11. Práctica de simulación) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 260.7876377952754865 Td
+(Practica estas preguntas sin leer la respuesta:) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 238.1104724409448181 Td
+(1. Explica FINPRO Store en un minuto.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 223.9372440944881646 Td
+(2. Explica la diferencia entre `src/` y `functions/`.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 209.7640157480313974 Td
+(3. Explica cómo funciona la validación del serial.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 195.5907874015747439 Td
+(4. Explica cómo evitas modificar la versión de producción.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 181.4175590551179766 Td
+(5. Explica qué sucede cuando se revierte un despacho.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 167.2443307086613231 Td
+(6. Explica la diferencia entre Firestore y Firebase Functions.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 153.0711023622046696 Td
+(7. Explica por qué existen roles y permisos.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 138.8978740157479024 Td
+(8. Menciona dos mejoras futuras realistas.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 116.220708661417234 Td
+(Después de responder, evalúate con tres criterios: claridad, relación con el problema y sinceridad técnica. No) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 102.0474803149605805 Td
+(intentes aparentar que una mejora propuesta ya está implementada.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.275 0.459 rg
+45.354330708661422 70.8663779527557836 Td
+(12. Lista de verificación antes de exponer) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 g
+211.9977952755905619 25.5120472440943331 Td
+(FINPRO Store · Guía de sustentación · Página 6) Tj
+ET
+endstream
+endobj
+15 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 16 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 1888
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. g
+53.8582677165354369 785.1970866141732586 Td
+(• [ ] Puedo explicar el sistema en un minuto sin leer.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 771.0238582677164914 Td
+(• [ ] Puedo ubicar `src/`, `functions/`, `App.jsx` y `firebase.js`.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 756.8506299212598378 Td
+(• [ ] Sé explicar frontend, backend, Firestore y Emulator.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 742.6774015748030706 Td
+(• [ ] Tengo datos de demostración en el emulador.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 728.5041732283464171 Td
+(• [ ] Los emuladores locales están iniciados antes de abrir la maqueta.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 714.3309448818897636 Td
+(• [ ] Practiqué el flujo: registro, inventario, despacho e informe.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 700.15771653543311 Td
+(• [ ] Sé explicar la validación de seriales.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 685.9844881889763428 Td
+(• [ ] Sé mencionar limitaciones y mejoras sin ocultarlas.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+53.8582677165354369 671.8112598425196893 Td
+(• [ ] Tengo plan B: capturas o video por si falla la demostración.) Tj
+ET
+BT
+/F2 15 Tf
+17.25 TL
+0.067 0.275 0.459 rg
+45.354330708661422 640.6301574803148924 Td
+(13. Mensaje final para recordar) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 606.614409448818833 Td
+(No necesitas explicar cada línea del código. Debes demostrar que entiendes el problema, el flujo de negocio, la) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0. g
+45.354330708661422 592.4411811023621794 Td
+(arquitectura, los datos, la seguridad y las decisiones técnicas del sistema.) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 g
+211.9977952755905619 25.5120472440943331 Td
+(FINPRO Store · Guía de sustentación · Página 7) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R ]
+/Count 7
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+23 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+24 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+25 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+26 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+27 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+28 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+29 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+30 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 17 0 R
+/F2 18 0 R
+/F3 19 0 R
+/F4 20 0 R
+/F5 21 0 R
+/F6 22 0 R
+/F7 23 0 R
+/F8 24 0 R
+/F9 25 0 R
+/F10 26 0 R
+/F11 27 0 R
+/F12 28 0 R
+/F13 29 0 R
+/F14 30 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+31 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261105132550-05'00')
+>>
+endobj
+32 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 33
+0000000000 65535 f 
+0000039561 00000 n 
+0000041422 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000007113 00000 n 
+0000007250 00000 n 
+0000013381 00000 n 
+0000013518 00000 n 
+0000018889 00000 n 
+0000019027 00000 n 
+0000025307 00000 n 
+0000025446 00000 n 
+0000031279 00000 n 
+0000031418 00000 n 
+0000037481 00000 n 
+0000037620 00000 n 
+0000039657 00000 n 
+0000039783 00000 n 
+0000039914 00000 n 
+0000040048 00000 n 
+0000040186 00000 n 
+0000040310 00000 n 
+0000040439 00000 n 
+0000040571 00000 n 
+0000040707 00000 n 
+0000040835 00000 n 
+0000040962 00000 n 
+0000041091 00000 n 
+0000041224 00000 n 
+0000041326 00000 n 
+0000041675 00000 n 
+0000041761 00000 n 
+trailer
+<<
+/Size 33
+/Root 32 0 R
+/Info 31 0 R
+/ID [ <4F44CEF3727994699AC67E84EDF54711> <4F44CEF3727994699AC67E84EDF54711> ]
+>>
+startxref
+41865
+%%EOF
